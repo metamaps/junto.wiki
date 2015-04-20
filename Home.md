@@ -1,5 +1,8 @@
 ### Let's take these and turn them into discrete, actionable, issues.
 
+* storing the history of who joined and left the room
+* handling when a user doesn't sign in
+* disabling certain view modes that can still be accessed by pressing spacebar
 * implement video controls for muting audio and/or video
 * optimize streaming, and video quality as much as possible
 * fix "a public channel" on welcome popup to "a public backchannel"
