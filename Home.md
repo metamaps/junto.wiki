@@ -1,5 +1,7 @@
 ### Let's take these and turn them into discrete, actionable, issues.
 
+* implement video controls for muting audio and/or video
+* optimize streaming, and video quality as much as possible
 * fix "a public channel" on welcome popup to "a public backchannel"
 * Make messages div always be showing the latest messages, not the oldest
 * When the messages panel is closed, show a little number with number of unread messages
