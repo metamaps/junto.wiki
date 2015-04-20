@@ -1,6 +1,8 @@
 ### Let's take these and turn them into discrete, actionable, issues.
 
 * storing the history of who joined and left the room
+* storing the topic history
+* putting the history of the room inline with the chat?
 * handling when a user doesn't sign in
 * disabling certain view modes that can still be accessed by pressing spacebar
 * implement video controls for muting audio and/or video
