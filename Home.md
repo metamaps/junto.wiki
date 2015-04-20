@@ -1,5 +1,6 @@
 ### Let's take these and turn them into discrete, actionable, issues.
 
+* make rooms url addressable
 * storing the history of who joined and left the room
 * storing the topic history
 * putting the history of the room inline with the chat?
