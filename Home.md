@@ -4,6 +4,8 @@
 
 ### Let's take these and turn them into discrete, actionable, issues.
 
+* limit to 5 participants
+* make an indicator on little room cards that shows that the room is "full", but that they can spectate/ participate
 * small sounds / dings when someone enters the space
 * make rooms url addressable
 * storing the history of who joined and left the room
