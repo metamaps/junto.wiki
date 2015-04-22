@@ -1,6 +1,6 @@
 ### launch ideas
-junto.cc
-Invite some scheduled conversations, and publicly announce them, and have people participate in the backchannel
+* junto.cc
+* Invite some scheduled conversations, and publicly announce them, and have people participate in the backchannel
 
 ### Let's take these and turn them into discrete, actionable, issues.
 
