@@ -1,3 +1,7 @@
+### user scenario
+(todo - Connor)
+
+
 ### launch ideas
 * junto.cc
 * Invite some scheduled conversations, and publicly announce them, and have people participate in the backchannel
