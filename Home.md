@@ -8,6 +8,7 @@
 
 ### Let's take these and turn them into discrete, actionable, issues.
 
+* maintain a globally visible list of people in the space, and when you hover over them, show where they are in the space, and if they're in a room, highlight it.
 * enable one way streaming to people who just watching the video conversation take place
 * limit to 5 participants
 * make an indicator on little room cards that shows that the room is "full", but that they can spectate/ participate
