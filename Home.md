@@ -1,5 +1,7 @@
 ### user scenario
-(todo - Connor)
+
+seeing faces -> feeling motivated, increasingly trusted and trusting (reassured)
+meeting someone new who has similar intentions - feeling excited
 
 
 ### launch ideas
