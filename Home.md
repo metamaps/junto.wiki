@@ -37,5 +37,6 @@ meeting someone new who has similar intentions -> feeling excited
 
 
 ### Other ideas
+* turn the chat functionality into using the Slack RTM api?
 * being able to invite someone into a room, attract their attention in the 'global' space
 * being able to "book" a room for a certain time
