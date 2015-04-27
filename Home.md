@@ -27,7 +27,6 @@ meeting someone new who has similar intentions -> feeling excited
 * Make messages div always be showing the latest messages, not the oldest
 * When the messages panel is closed, show a little number with number of unread messages
 * When a message gets sent within a room, make the small surface pulse/lightup somehow
-* if mobile, use firebaseAuthWithRedirect, not Popup
 * twitter feed on back of rooms
 * Embedding metamaps
 * Letting someone set the map by id
@@ -40,3 +39,7 @@ meeting someone new who has similar intentions -> feeling excited
 * turn the chat functionality into using the Slack RTM api?
 * being able to invite someone into a room, attract their attention in the 'global' space
 * being able to "book" a room for a certain time
+
+
+### DONE
+* if use firebaseAuthWithRedirect, not Popup
