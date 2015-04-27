@@ -5,10 +5,10 @@ discover and connect with people with similar intentions.
 people wanting to shift from personal intent to collective intent to collective action
 
 ### what do we think we can offer?
-discoverability through serendipity: an "open space" for self-organization
-facilitating the trust/productivity possible through face-to-face connection (in a generative context)
-pre-existing connectivity tools in a new context
-a community of progressive minds
+discoverability through serendipity: an "open space" for self-organization  
+facilitating the trust/productivity possible through face-to-face connection (in a generative context)  
+pre-existing connectivity tools in a new context  
+a community of progressive minds  
 
 ### where can we rely on and integrate other existing technologies and functionalities?
 webrtc for video (P2P)
