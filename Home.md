@@ -58,6 +58,7 @@ Jane. 45. Has over 100 'thin connections' to other changemakers built in shared 
 
 
 ### Other ideas
+* enable using @ messages to DM people on twitter who aren't online
 * turn the chat functionality into using the Slack RTM api?
 * being able to invite someone into a room, attract their attention in the 'global' space
 * being able to "book" a room for a certain time
