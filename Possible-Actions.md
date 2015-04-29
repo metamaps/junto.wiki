@@ -13,7 +13,6 @@
 * disabling certain view modes that can still be accessed by pressing spacebar
 * implement video controls for muting audio and/or video
 * optimize streaming, and video quality as much as possible
-* fix "a public channel" on welcome popup to "a public backchannel"
 * Make messages div always be showing the latest messages, not the oldest
 * When the messages panel is closed, show a little number with number of unread messages
 * When a message gets sent within a room, make the small surface pulse/lightup somehow
@@ -35,3 +34,4 @@
 
 ### DONE
 * if use firebaseAuthWithRedirect, not Popup
+* fix "a public channel" on welcome popup to "a public backchannel"
